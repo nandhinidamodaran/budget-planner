@@ -1,29 +1,49 @@
-# budget-planner
+Features: 
 
-This template should help get you started developing with Vue 3 in Vite.
+ Add, Edit, and Delete Income & Expenses
 
-## Recommended IDE Setup
+ Filter entries by category and month
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+ Interactive Charts using Chart.js
 
-## Customize configuration
+Pie Chart → Expenses by category
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Bar Chart → Monthly expenses
 
-## Project Setup
+ Track Savings Goals with progress
 
-```sh
+ Data stored securely in Firebase Firestore
+
+ Fully responsive UI (works on desktop & mobile)
+
+ Tech Stack:
+
+Frontend: Vue.js + Vite
+
+Styling: Tailwind CSS
+
+Database: Firebase Firestore
+
+Charts: Chart.js
+
+Hosting: Firebase Hosting / GitHub Pages
+
+Project Setup:
+1️ Clone Repository
+git clone https://github.com/nandhinidamodaran>/budget-planner.git
+cd budget-planner
+
+Install Dependencies:
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+Run Development Server:
 npm run dev
-```
 
-### Compile and Minify for Production
+Firebase Setup:
+Go to Firebase Console
+Create a new project → Enable Firestore
+Copy your config and paste in src/firebase.js
+Update Firestore security rules for your needs.
 
-```sh
-npm run build
-```
+Author:
+D Nandhini – Internship Project at Elevate Labs
